@@ -1,0 +1,26 @@
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Dataset & Data folder
+data/
+!data/README.md
+
+# Model & Checkpoints
+model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.zip
+
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
