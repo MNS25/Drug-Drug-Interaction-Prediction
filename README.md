@@ -1,4 +1,4 @@
-# DDI-ChemBERTa
+# Drug-drug-interaction-prediction
 
 A Deep Learning project for **Drug-Drug Interaction (DDI) Prediction** using **ChemBERTa**, a Transformer model pre-trained on chemical molecular representations (SMILES).
 
