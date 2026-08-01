@@ -142,7 +142,7 @@ Architecture:
 Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/DDI-ChemBERTa.git
+git clone https://github.com/MNS25/Drug-Drug-Interaction-Prediction.git
 ```
 
 Move into the project directory
